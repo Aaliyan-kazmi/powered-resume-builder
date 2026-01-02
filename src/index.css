@@ -1,0 +1,171 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.Custom_Container {
+  width: 1200px;
+  /* background-color: tan; */
+  padding: 10px;
+  margin: auto;
+}
+
+.screenCenter {
+  width: 100%;
+  /* background-color: tomato; */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #4ade80, #a855f7);
+}
+.GotoHome {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: black;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.GotoHome:hover {
+  background-color: #141414;
+}
+
+@media (max-width: 1400px) {
+  .Custom_Container {
+    max-width: 1200px;
+    /* background-color: #4ade80; */
+  }
+}
+@media (max-width: 1200px) {
+  .Custom_Container {
+    max-width: 960px;
+  }
+}
+@media (max-width: 992px) {
+  .Custom_Container {
+    max-width: 720px;
+  }
+  .Start-building h1 {
+    font-size: 40px !important;
+    line-height: 42px;
+  }
+  .Start-building h6 {
+    font-size: 20px !important;
+  }
+  .getStartbtn {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 800px) {
+  .RM_Col_1 {
+    width: 100% !important;
+  }
+  .RM_Col_2 {
+    width: 100% !important;
+  }
+  .aside_dashboard {
+    width: 100% !important;
+    height: 50px !important;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    flex-direction: row !important;
+    align-items: center;
+    z-index: 1000;
+  }
+
+  .aside_dashboard button {
+    width: 50px !important;
+    /* background-color: red; */
+    margin-top: 0px !important;
+    padding: 12px 0px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+  }
+  .ResumeManagerRow {
+    flex-wrap: wrap !important;
+    margin-top: 30px;
+  }
+  .BasicResumeData {
+    height: auto !important;
+  }
+  .TemplatesCV {
+    margin-top: 10px;
+  }
+  .PopopOpenCv_inner {
+    width: 100% !important;
+  }
+  .PopopOpenCv {
+    margin-top: 20px;
+    height: auto !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .Custom_Container {
+    max-width: 540px;
+  }
+  .Start-building h1 {
+    font-size: 30px !important;
+
+    line-height: 42px;
+  }
+  .Start-building h6 {
+    margin-top: 15px !important;
+    font-size: 16px !important;
+  }
+}
+
+.shortLogo {
+  display: none;
+}
+
+@media (max-width: 650px) {
+  .CreateResumeButton,
+  .ResumeListContent {
+    width: 100% !important;
+  }
+  .Expirence_in_Job {
+    width: 48%;
+  }
+}
+@media (max-width: 576px) {
+  .Custom_Container {
+    max-width: 100%;
+  }
+  .longLogo {
+    display: none;
+  }
+  .shortLogo {
+    display: block;
+  }
+  .Start-building h1 {
+    text-align: start !important;
+
+    line-height: 40px;
+  }
+  .Submit_btn {
+    font-size: 16px;
+  }
+  .Expirence_in_Job {
+    width: 100% !important;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 400px) {
+  .Custom_Container {
+    max-width: 100%;
+  }
+  .Start-building h1 {
+    line-height: 40px !important;
+  }
+}
